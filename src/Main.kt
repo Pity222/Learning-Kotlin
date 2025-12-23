@@ -24,6 +24,32 @@ fun main() {
     println("name3 is $name3")
 
 
+    println("Score is ${100+2000}")
+
+
+
+    //////////////////////////////////////////////////////////////////
+    ///////////////////77 Array
+    val arr=arrayOf(1,2,3,4,5)
+
+    val arr2=arr.clone()
+
+    println(arr2.contentToString())
+
+    println(arr[1])
+    println(arr[2])
+
+
+    // deklarerar arrays int
+
+
+    val array_int: IntArray=intArrayOf(1,2,3,4,5,400,5000,500,6000,6000,40)
+    println("Please tell us your age? ")
+    val age=Integer.valueOf(readLine())
+
+
+
+
 
 
 
