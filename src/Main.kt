@@ -1,27 +1,18 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import OOP.Person
+
 fun main() {
 
 
-
-    var range=100..1
-
-
-    println("hello world")
-
-    val name="robert"
-    var language="Kotlin"
-    language="Java"
-
-    val name2:String="sonny"
+    val p1= Person()
+    p1.age=3000
+    println("Your fistname is ${p1.Firstname} and your secondname is ${p1.Lastname} +${p1.age}")
+    p1.fullName
 
 
-    var language2:String?="Java"
-    language2=null
+    val p2= Person(5)
+    println("your age is ${p2.age}")
 
-
-    val name3="this is your meaning1"
-    println("name3 is $name3")
+    val p3= Person("sonny")
 
 
 
@@ -31,4 +22,51 @@ fun main() {
 
 
 
+
+    println("Score is ${100+2000}")
+
+
+
+    //////////////////////////////////////////////////////////////////
+    ///////////////////77 Array
+    val arr=arrayOf(1,2,3,4,5)
+
+    val arr2=arr.clone()
+
+    println(arr2.contentToString())
+
+    println(arr[1])
+    println(arr[2])
+
+
+    // deklarerar arrays int
+
+
+    val array_int: IntArray=intArrayOf(1,2,3,4,5,400,5000,500,6000,6000,40)
+    println("Please tell us your age? ")
+    val age=Integer.valueOf(readLine())
+
+
+
+    
+
+
+
+
+
+
+}
+
+
+
+private fun array_lista() {
+    val list = listOf<String>("A", "B", "C", "D", "E", "F", "G", "H", "I", "J")
+    val map = mapOf(1 to "how", 2 to "sonny", 3 to "robert", 4 to "sonny", 5 to "bob")
+}
+
+private fun metod() {
+    println("Enter your age? ")
+    val age = Integer.valueOf(readLine())
+    val isthis = if (age >= 20) println("bad age bro") else println("bro stop")
+    println(isthis)
 }
