@@ -1,4 +1,8 @@
+import OOP.Car
+import OOP.Human
 import OOP.Person
+import OOP.Rectangle
+import OOP.test3
 
 fun main() {
 
@@ -14,6 +18,14 @@ fun main() {
 
     val p3= Person("sonny")
 
+    val mybook= test3(33,"sonny","gonny",20,200)
+
+
+
+
+    val human= Human()
+
+    var rectangle1= Rectangle(2000,-300)
 
 
 
@@ -48,7 +60,14 @@ fun main() {
 
 
 
-    
+    val testcar= Car()
+    testcar.info()
+
+
+
+
+
+
 
 
 
